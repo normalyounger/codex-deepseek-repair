@@ -1,0 +1,26 @@
+# Local-only history, backups, plans and credentials
+.codex/
+.cc-switch/
+auth.json
+config.toml
+.env
+.env.*
+*.jsonl
+*.jsonl.*
+*.zst
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.zip
+*.bak
+plan.json
+pending.json
+original/
+fixed/
+work/
+outputs/
+__pycache__/
+*.pyc
+tests/results*.json
+tests/toy-*/
